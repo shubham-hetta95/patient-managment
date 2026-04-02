@@ -1,0 +1,12 @@
+### PUT patient
+PUT http://localhost:4000/patients/223e4567-e89b-12d3-a456-426614174012
+Content-Type: application/json
+
+{
+  "name": "John doe asd",
+  "email": "daniel.lewis@example.com",
+  "address": "123 Chandigarh",
+  "dateOfBirth": "1995-09-09"
+}
+
+###

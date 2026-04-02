@@ -1,0 +1,13 @@
+###
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+    "name": "John",
+    "email": "shubham.hetta@gmail.com",
+    "address": "123 Chandigarh",
+    "dateOfBirth": "1995-09-09",
+    "registeredDate": "2026-03-03"
+}
+
+###
